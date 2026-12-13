@@ -1,0 +1,2 @@
+Export or copy-paste your full, unedited AI chat sessions used for this assessment into this folder (for example: prompts/gemini-session.md).
+Do not summarize, convert, or edit the chat logs. Delete this placeholder file after saving your prompt files.
